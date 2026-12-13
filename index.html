@@ -90,8 +90,7 @@ h2{font-size:30px !important}
 <symbol id="i-bars" viewBox="0 0 48 48"><rect x="6" y="28" width="8" height="14"/><rect x="20" y="17" width="8" height="25"/><rect x="34" y="6" width="8" height="36"/></symbol>
 <symbol id="i-plus" viewBox="0 0 12 12"><path d="M6 1V11M1 6H11"/></symbol>
 </defs>
-<path d="M580 80C720 -5 870 100 1029 55" stroke-dasharray="3 9"/>
-<g><use href="#i-plane" x="-29" y="-29" width="58" height="58" transform="rotate(-12)"/><animateMotion dur="14s" repeatCount="indefinite" path="M580 80C720 -5 870 100 1029 55"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="14s" repeatCount="indefinite"/></g>
+<g opacity="1"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.875;.95;1" dur="12s" repeatCount="indefinite"/><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.050;0.085;1" dur="12s" repeatCount="indefinite"/><path d="M617 124V158"/><rect x="610" y="134" width="14" height="16" fill="#D0A845" fill-opacity=".6"/></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.088;0.123;1" dur="12s" repeatCount="indefinite"/><path d="M665 114V150"/><rect x="658" y="124" width="14" height="20" fill="#D0A845" fill-opacity=".6"/></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.125;0.160;1" dur="12s" repeatCount="indefinite"/><path d="M713 118V146"/><rect x="706" y="128" width="14" height="12" /></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.163;0.198;1" dur="12s" repeatCount="indefinite"/><path d="M761 100V140"/><rect x="754" y="108" width="14" height="24" fill="#D0A845" fill-opacity=".6"/></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.200;0.235;1" dur="12s" repeatCount="indefinite"/><path d="M809 92V128"/><rect x="802" y="100" width="14" height="20" fill="#D0A845" fill-opacity=".6"/></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.238;0.273;1" dur="12s" repeatCount="indefinite"/><path d="M857 94V120"/><rect x="850" y="98" width="14" height="14" /></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.275;0.310;1" dur="12s" repeatCount="indefinite"/><path d="M905 72V112"/><rect x="898" y="80" width="14" height="24" fill="#D0A845" fill-opacity=".6"/></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.312;0.348;1" dur="12s" repeatCount="indefinite"/><path d="M953 58V96"/><rect x="946" y="64" width="14" height="24" fill="#D0A845" fill-opacity=".6"/></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.350;0.385;1" dur="12s" repeatCount="indefinite"/><path d="M1001 40V84"/><rect x="994" y="48" width="14" height="24" fill="#D0A845" fill-opacity=".6"/></g><path d="M610 108L658 98L706 102L754 86L802 74L850 80L898 56L946 42L994 26" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" values="1;1;0;0" keyTimes="0;0.375;0.625;1" dur="12s" repeatCount="indefinite"/></path><path d="M980 23L994 26L985 36.5" opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.615;0.655;1" dur="12s" repeatCount="indefinite"/></path></g>
 <g class="fl" style="animation-duration:6s;animation-delay:-1.3s"><use href="#i-coin" x="480" y="22" width="50" height="50" transform="rotate(10 505 47)"/></g>
 <g class="fl" style="animation-duration:7s;animation-delay:-2.6s"><use href="#i-pie" x="1090" y="112" width="46" height="46" transform="rotate(18 1113 135)"/></g>
 <g class="deco-mid"><g class="fl" style="animation-duration:5s;animation-delay:-3.9s"><use href="#i-bars" x="575" y="300" width="40" height="40" transform="rotate(-6 595 320)"/></g><g class="fl" style="animation-duration:6s;animation-delay:-5.2s"><use href="#i-coin" x="580" y="450" width="34" height="34"/></g></g>
@@ -100,7 +99,6 @@ h2{font-size:30px !important}
 <g class="fl" style="animation-duration:6s;animation-delay:-9.1s"><use href="#i-bars" x="330" y="608" width="38" height="38" transform="rotate(-6 349 627)"/></g>
 <g class="fl" style="animation-duration:7s;animation-delay:-10.4s"><use href="#i-line" x="1070" y="588" width="56" height="56"/></g>
 <use class="tw" style="animation-delay:-0.8s" href="#i-plus" x="300" y="40" width="12" height="12"/>
-<use class="tw" style="animation-delay:-1.6s" href="#i-plus" x="700" y="125" width="12" height="12"/>
 <use class="tw" style="animation-delay:-2.4s" href="#i-plus" x="880" y="590" width="12" height="12"/>
 <use class="tw" style="animation-delay:-3.2s" href="#i-plus" x="200" y="642" width="12" height="12"/>
 <use class="tw" style="animation-delay:-4.0s" href="#i-plus" x="1100" y="525" width="12" height="12"/>
@@ -228,7 +226,7 @@ h2{font-size:30px !important}
 <script>
 (function(){
 var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var svg=document.querySelector('svg.deco');if(rm&&svg&&svg.pauseAnimations)svg.pauseAnimations();
+var svg=document.querySelector('svg.deco');if(rm&&svg&&svg.pauseAnimations){if(svg.setCurrentTime)svg.setCurrentTime(9);svg.pauseAnimations();}
 var ebs=document.querySelectorAll('section>.eb');
 if(rm||!('IntersectionObserver' in window)){ebs.forEach(function(e){e.classList.add('in')});return;}
 document.documentElement.classList.add('js');
