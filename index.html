@@ -7,31 +7,47 @@
 <meta name="description" content="BYIC UCS is the Bursa Young Investor Club at UiTM Cawangan Selangor, a student club under the umbrella of Bursa Malaysia.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@500;700&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0}
-a{color:#2A5BB5}a:hover{color:#0B1F44}
-.nl{text-decoration:none;color:#4A5878;font-size:14px}.nl:hover{color:#0B1F44}
-.card{display:block;background:#F7F9FD;border:1px solid #D5DDEC;border-radius:16px;padding:28px;color:#0B1F44}
-.ct{margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:21px;line-height:1.2}
-.cd{margin:0 0 16px;color:#4A5878;font-size:15px}
-.eb{margin:0 0 12px;color:#2A5BB5;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase}
-.pc{background:#FFFFFF;border:1px solid #D5DDEC;border-radius:16px;padding:36px}
-.btn{text-decoration:none;background:#0B1F44;color:#FFFFFF;font-weight:600;padding:14px 28px;border-radius:8px}.btn:hover{color:#FFFFFF;background:#2A5BB5}
-.ph{margin:0;font-weight:500;color:#4A5878;border:1px dashed #9AA8C7;border-radius:8px;padding:10px 20px}
-.mt{display:none}.burger{display:none;font-size:26px;cursor:pointer;line-height:1;padding:4px 10px;border:1px solid #D5DDEC;border-radius:8px}
+a{color:#8A6D2F}a:hover{color:#101D32}
+.nl{text-decoration:none;color:#5B6677;font-size:14px}.nl:hover{color:#101D32}
+.card{display:block;background:#F4F1E9;border:1px solid #E2DCCB;border-radius:16px;padding:28px;color:#101D32}
+.ct{margin:0 0 8px;font-family:'Playfair Display',serif;font-size:21px;line-height:1.2}
+.cd{margin:0 0 16px;color:#5B6677;font-size:15px}
+.eb{margin:0 0 12px;color:#8A6D2F;font-size:14px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase}
+.pc{background:#FFFFFF;border:1px solid #E2DCCB;border-radius:16px;padding:36px}
+.btn{text-decoration:none;background:#101D32;color:#FFFFFF;font-weight:600;padding:14px 28px;border-radius:8px}.btn:hover{color:#FFFFFF;background:#8A6D2F}
+.ph{margin:0;font-weight:500;color:#5B6677;border:1px dashed #B5AD98;border-radius:8px;padding:10px 20px}
+.mt{display:none}.burger{display:none;font-size:26px;cursor:pointer;line-height:1;padding:4px 10px;border:1px solid #E2DCCB;border-radius:8px}
 .mnav{display:flex;align-items:center;gap:20px}
 .more{position:relative}.more summary{cursor:pointer;list-style:none}.more summary::-webkit-details-marker{display:none}
-.mp{position:absolute;right:0;top:32px;background:#FFFFFF;border:1px solid #D5DDEC;border-radius:12px;padding:8px 0;min-width:230px;box-shadow:0 8px 24px rgba(11,31,68,.12);z-index:20;display:flex;flex-direction:column}
+.mp{position:absolute;right:0;top:32px;background:#FFFFFF;border:1px solid #E2DCCB;border-radius:12px;padding:8px 0;min-width:230px;box-shadow:0 8px 24px rgba(11,31,68,.12);z-index:20;display:flex;flex-direction:column}
 .mp a{padding:8px 16px}
-.btn.red{background:#D6001C}.btn.red:hover{background:#A80016}
+.btn.red{background:#D0A845;color:#101D32}.btn.red:hover{background:#B8902F;color:#101D32}
 .card,.pc{transition:transform .2s,box-shadow .2s}.card:hover,.pc:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(11,31,68,.1)}
-.ann{background:#0B1F44;color:#FFFFFF;text-align:center;font-size:14px;padding:8px 16px}.ann a{color:#FFFFFF;text-decoration:none}.ann span{color:#F2B544;font-weight:600}
+.ann{background:#101D32;color:#FFFFFF;text-align:center;font-size:14px;padding:8px 16px}.ann a{color:#FFFFFF;text-decoration:none}.ann span{color:#D0A845;font-weight:600}
 .stick{display:none}
-.faq{border-top:1px solid #D5DDEC;padding:16px 0}.faq summary{cursor:pointer;font-weight:600;font-size:17px}.faq p{margin:8px 0 0;color:#4A5878}
-.photo{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:#EEF2FA;border:1px dashed #9AA8C7;border-radius:16px;color:#4A5878;font-weight:500}
+.faq{border-top:1px solid #E2DCCB;padding:16px 0}.faq summary{cursor:pointer;font-weight:600;font-size:17px}.faq p{margin:8px 0 0;color:#5B6677}
+.photo{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:#F4F1E9;border:1px dashed #B5AD98;border-radius:16px;color:#5B6677;font-weight:500}
+@media (max-width:1000px){.deco{display:none}}
+@media (max-width:1240px){.deco-mid{display:none}}
 @media (prefers-reduced-motion:reduce){.card,.pc{transition:none}.card:hover,.pc:hover{transform:none}}
 @media (max-width:820px){.burger{display:block}.mnav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:4px;padding:8px 0 16px}.mt:checked~.mnav{display:flex}.mnav .nl{padding:8px 0;font-size:16px}.more{width:100%}.mp{position:static;box-shadow:none;border:0;padding:0 0 0 12px;min-width:0}.mnav .btn{margin-top:8px}}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-75%;width:50%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .7s ease}
+.btn:hover::after{left:130%}
+@keyframes fu{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hl>*{animation:fu .9s ease both}.hl>*:nth-child(2){animation-delay:.12s}.hl>*:nth-child(3){animation-delay:.24s}.hl>*:nth-child(4){animation-delay:.36s}.hl>*:nth-child(5){animation-delay:.48s}
+.hc{animation:fu .9s ease .5s both}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+.fl{animation:fl 6s ease-in-out infinite}.tw{animation:tw 4s ease-in-out infinite}
+section>.eb::after{content:"";display:block;width:0;height:2px;background:#D0A845;margin-top:8px;transition:width .9s ease .15s}
+section>.eb.in::after{width:44px}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.hl>*,.hc,.fl,.tw{animation:none}.btn::after{display:none}.js .rv{opacity:1;transform:none;transition:none}}
 @media (max-width:640px){.stick{display:block;position:fixed;left:16px;right:16px;bottom:16px;text-align:center;z-index:30;box-shadow:0 6px 20px rgba(11,31,68,.3)}}
 @media (max-width:640px){
 header,section,footer>div{padding-left:20px !important;padding-right:20px !important}
@@ -46,93 +62,119 @@ h2{font-size:30px !important}
 </head>
 <body>
 
-<div id="top" style="background:#FFFFFF;color:#0B1F44;font-family:Inter,sans-serif;line-height:1.6">
-<div style="height:5px;background:linear-gradient(90deg,#D6001C 0 33.3%,#2A5BB5 33.3% 66.6%,#E8A317 66.6%)"></div>
-<a class="stick btn red" href="#join">Join Us</a>
+<div id="top" style="background:#FFFFFF;color:#101D32;font-family:Inter,sans-serif;line-height:1.6">
+<div style="height:5px;background:#D0A845"></div>
+<a class="stick btn red" href="join.html">Join Us</a>
 <header style="max-width:1120px;margin:0 auto;padding:16px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
-<a href="#top"><img src="byic-logo.png" alt="BYIC UCS – Bursa Young Investor Club, UiTM Cawangan Selangor" style="height:56px;width:auto;display:block"></a>
+<a href="index.html"><img src="byic-logo.png" alt="BYIC UCS – Bursa Young Investor Club, UiTM Cawangan Selangor" style="height:64px;width:auto;display:block"></a>
 <input type="checkbox" id="mt" class="mt">
 <label for="mt" class="burger" aria-label="Menu">☰</label>
 <nav class="mnav">
 <a class="nl" href="about.html">About</a>
 <a class="nl" href="programmes.html">Programmes</a>
+<a class="nl" href="events.html">Events</a>
 <a class="nl" href="knowledge-centre.html">Knowledge Centre</a>
 <a class="nl" href="leadership.html">Leadership</a>
-<details class="more"><summary class="nl">More ▾</summary><div class="mp"><a class="nl" href="partners.html">Partners &amp; Collaborations</a><a class="nl" href="social-impact.html">Social Impact</a><a class="nl" href="newsroom.html">Newsroom</a></div></details>
-<a class="btn red" href="#join" style="font-size:14px;padding:10px 20px">Join Us</a>
+<details class="more"><summary class="nl">More ▾</summary><div class="mp"><a class="nl" href="partners.html">Partners &amp; Collaborations</a><a class="nl" href="social-impact.html">Student Welfare &amp; Social Impact</a><a class="nl" href="publications.html">Publications &amp; Reports</a><a class="nl" href="newsroom.html">Newsroom</a><a class="nl" href="partnership-enquiry.html">Partnership Enquiry</a></div></details>
+<a class="btn red" href="join.html" style="font-size:14px;padding:10px 20px">Join Us</a>
 </nav>
 </header>
-<section style="max-width:1120px;margin:0 auto;padding:72px 32px 88px;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
-<div style="flex:1 1 460px">
-<p style="display:inline-block;margin:0 0 20px;background:#EEF2FA;border:1px solid #D5DDEC;border-radius:999px;padding:6px 16px;font-size:14px;font-weight:600">A club under the umbrella of Bursa Malaysia</p>
-<p class="eb" style="margin-bottom:20px">Bursa Young Investor Club · UiTM Cawangan Selangor</p>
-<h1 style="margin:0 0 24px;font-family:'Space Grotesk',sans-serif;font-size:64px;line-height:1.05;font-weight:700">Invest early.<br>Learn together.</h1>
-<p style="margin:0 0 36px;font-size:19px;color:#4A5878;max-width:520px">A student community that turns curiosity about the capital market into real knowledge, real connections and real experience.</p>
+<section style="background:#101D32;overflow:hidden"><div style="position:relative;max-width:1120px;margin:0 auto;padding:96px 32px 104px;display:flex;flex-wrap:wrap;gap:56px;align-items:center">
+<svg class="deco" aria-hidden="true" style="position:absolute;top:0;left:0;width:100%;height:100%;opacity:.4;pointer-events:none" viewBox="0 0 1184 677" fill="none" stroke="#D0A845" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<symbol id="i-plane" viewBox="0 0 48 48"><path d="M4 22L44 4L30 44L22 28Z"/><path d="M22 28L44 4"/></symbol>
+<symbol id="i-candles" viewBox="0 0 48 48"><rect x="6" y="14" width="8" height="16"/><path d="M10 8V14M10 30V38"/><rect x="20" y="8" width="8" height="18"/><path d="M24 3V8M24 26V34"/><rect x="34" y="18" width="8" height="14"/><path d="M38 12V18M38 32V40"/></symbol>
+<symbol id="i-line" viewBox="0 0 48 48"><path d="M4 38L16 24L24 31L42 11"/><path d="M31 11H42V22"/></symbol>
+<symbol id="i-coin" viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="13"/><path d="M24 15V33M29 20H21A3.5 3.5 0 0021 27H27A3.5 3.5 0 0127 33H19"/></symbol>
+<symbol id="i-pie" viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><path d="M24 24V5M24 24L41 33"/></symbol>
+<symbol id="i-bars" viewBox="0 0 48 48"><rect x="6" y="28" width="8" height="14"/><rect x="20" y="17" width="8" height="25"/><rect x="34" y="6" width="8" height="36"/></symbol>
+<symbol id="i-plus" viewBox="0 0 12 12"><path d="M6 1V11M1 6H11"/></symbol>
+</defs>
+<path d="M580 80C720 -5 870 100 1029 55" stroke-dasharray="3 9"/>
+<g><use href="#i-plane" x="-29" y="-29" width="58" height="58" transform="rotate(-12)"/><animateMotion dur="14s" repeatCount="indefinite" path="M580 80C720 -5 870 100 1029 55"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.9;1" dur="14s" repeatCount="indefinite"/></g>
+<g class="fl" style="animation-duration:6s;animation-delay:-1.3s"><use href="#i-coin" x="480" y="22" width="50" height="50" transform="rotate(10 505 47)"/></g>
+<g class="fl" style="animation-duration:7s;animation-delay:-2.6s"><use href="#i-pie" x="1090" y="112" width="46" height="46" transform="rotate(18 1113 135)"/></g>
+<g class="deco-mid"><g class="fl" style="animation-duration:5s;animation-delay:-3.9s"><use href="#i-bars" x="575" y="300" width="40" height="40" transform="rotate(-6 595 320)"/></g><g class="fl" style="animation-duration:6s;animation-delay:-5.2s"><use href="#i-coin" x="580" y="450" width="34" height="34"/></g></g>
+<g class="fl" style="animation-duration:7s;animation-delay:-6.5s"><use href="#i-line" x="700" y="515" width="52" height="52"/></g>
+<g class="fl" style="animation-duration:5s;animation-delay:-7.8s"><use href="#i-candles" x="40" y="600" width="56" height="56" transform="rotate(-8 68 628)"/></g>
+<g class="fl" style="animation-duration:6s;animation-delay:-9.1s"><use href="#i-bars" x="330" y="608" width="38" height="38" transform="rotate(-6 349 627)"/></g>
+<g class="fl" style="animation-duration:7s;animation-delay:-10.4s"><use href="#i-line" x="1070" y="588" width="56" height="56"/></g>
+<use class="tw" style="animation-delay:-0.8s" href="#i-plus" x="300" y="40" width="12" height="12"/>
+<use class="tw" style="animation-delay:-1.6s" href="#i-plus" x="700" y="125" width="12" height="12"/>
+<use class="tw" style="animation-delay:-2.4s" href="#i-plus" x="880" y="590" width="12" height="12"/>
+<use class="tw" style="animation-delay:-3.2s" href="#i-plus" x="200" y="642" width="12" height="12"/>
+<use class="tw" style="animation-delay:-4.0s" href="#i-plus" x="1100" y="525" width="12" height="12"/>
+</svg>
+<div class="hl" style="flex:1 1 460px">
+<p style="display:inline-block;margin:0 0 20px;background:rgba(255,255,255,.1);border:1px solid rgba(208,168,69,.6);color:#FFFFFF;border-radius:999px;padding:6px 16px;font-size:14px;font-weight:600">A club under the umbrella of Bursa Malaysia</p>
+<p class="eb" style="margin-bottom:20px;color:#D0A845">Bursa Young Investor Club · UiTM Cawangan Selangor</p>
+<h1 style="margin:0 0 24px;font-family:'Playfair Display',serif;font-size:52px;line-height:1.1;font-weight:700;color:#FFFFFF">Building tomorrow’s investors, leaders and changemakers.</h1>
+<p style="margin:0 0 36px;font-size:19px;color:#E6E1D3;max-width:520px">An investment and financial education community connecting students with the capital market, industry and opportunities.</p>
 <div style="display:flex;flex-wrap:wrap;gap:16px">
-<a class="btn red" href="#join">Become a member</a>
-<a href="programmes.html" style="text-decoration:none;border:1px solid #0B1F44;color:#0B1F44;font-weight:600;padding:14px 28px;border-radius:8px">Explore programmes</a>
+<a class="btn red" href="join.html">Become a member</a>
+<a href="programmes.html" style="text-decoration:none;border:1px solid #FFFFFF;color:#FFFFFF;font-weight:600;padding:14px 28px;border-radius:8px">Explore programmes</a>
 </div>
 </div>
-<a href="programmes.html" class="card" style="flex:1 1 320px;border-top:4px solid #D6001C;padding:36px;text-decoration:none">
-<p class="eb" style="font-size:13px">Featured programme</p>
-<h2 style="margin:0 0 12px;font-family:'Space Grotesk',sans-serif;font-size:32px;line-height:1.15">BYIC Twin Perdana Program 2027</h2>
-<p style="margin:0 0 24px;color:#4A5878">Two phases. One forum and one national challenge for young investors.</p>
-<p style="margin:0;font-size:14px;border-top:1px solid #D5DDEC;padding-top:16px">Powered by Bursa Malaysia</p>
+<a href="programmes.html" class="card hc" style="flex:1 1 320px;background:rgba(255,255,255,.06);border:1px solid rgba(208,168,69,.4);border-top:3px solid #D0A845;color:#FFFFFF;padding:36px;text-decoration:none">
+<p class="eb" style="font-size:13px;color:#D0A845">Featured programme</p>
+<h2 style="margin:0 0 12px;font-family:'Playfair Display',serif;font-size:32px;line-height:1.15;color:#FFFFFF">BYIC Twin Perdana Program 2027</h2>
+<p style="margin:0 0 24px;color:#D9D5C8">Two phases. One forum and one national challenge for young investors.</p>
+<p style="margin:0;font-size:14px;border-top:1px solid rgba(208,168,69,.4);padding-top:16px;color:#D0A845">Powered by Bursa Malaysia</p>
 </a>
-</section>
-<section style="border-top:1px solid #D5DDEC;border-bottom:1px solid #D5DDEC;background:#EEF2FA">
+</div></section>
+<section style="border-top:1px solid #E2DCCB;border-bottom:1px solid #E2DCCB;background:#F4F1E9">
 <div style="max-width:1120px;margin:0 auto;padding:28px 32px;display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between">
 <div style="display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center">
-<p style="margin:0;color:#4A5878;font-size:14px;letter-spacing:0.08em;text-transform:uppercase">Under the umbrella of</p>
+<p style="margin:0;color:#5B6677;font-size:14px;letter-spacing:0.08em;text-transform:uppercase">Under the umbrella of</p>
 <img src="bursa-malaysia-logo.png" alt="Bursa Malaysia" style="height:88px;width:auto;display:block">
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center">
-<p style="margin:0;color:#4A5878;font-size:14px;letter-spacing:0.08em;text-transform:uppercase">Collaborative partner</p>
+<p style="margin:0;color:#5B6677;font-size:14px;letter-spacing:0.08em;text-transform:uppercase">Collaborative partner</p>
 <img src="say-logo.png" alt="Selangor Youth Community (SAY)" style="height:36px;width:auto;display:block">
 </div>
 </div>
 </section>
-<section style="background:#0B1F44;color:#FFFFFF">
+<section style="background:#101D32;color:#FFFFFF">
 <div style="max-width:1120px;margin:0 auto;padding:56px 32px">
-<p class="eb" style="color:#C9D6F2">Our reach</p>
-<h2 style="margin:0 0 32px;font-family:'Space Grotesk',sans-serif;font-size:36px;line-height:1.15">BYIC UCS in numbers</h2>
+<p class="eb" style="color:#D9D5C8">Our reach</p>
+<h2 style="margin:0 0 32px;font-family:'Playfair Display',serif;font-size:36px;line-height:1.15">BYIC UCS in numbers</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px">
-<div><p style="margin:0;font-family:'Space Grotesk',sans-serif;color:#F2B544;font-size:48px;font-weight:700;line-height:1.1">56</p><p style="margin:4px 0 0;color:#C9D6F2;font-size:15px">Members</p></div>
-<div><p style="margin:0;font-family:'Space Grotesk',sans-serif;color:#F2B544;font-size:48px;font-weight:700;line-height:1.1">21</p><p style="margin:4px 0 0;color:#C9D6F2;font-size:15px">Collaborations</p></div>
-<div><p style="margin:0;font-family:'Space Grotesk',sans-serif;color:#F2B544;font-size:48px;font-weight:700;line-height:1.1">32</p><p style="margin:4px 0 0;color:#C9D6F2;font-size:15px">Programmes &amp; events</p></div>
-<div><p style="margin:0;font-family:'Space Grotesk',sans-serif;color:#F2B544;font-size:48px;font-weight:700;line-height:1.1">200+</p><p style="margin:4px 0 0;color:#C9D6F2;font-size:15px">People reached</p></div>
+<div><p class="count" style="margin:0;font-family:'Playfair Display',serif;color:#D0A845;font-size:48px;font-weight:700;line-height:1.1">56</p><p style="margin:4px 0 0;color:#D9D5C8;font-size:15px">Members</p></div>
+<div><p class="count" style="margin:0;font-family:'Playfair Display',serif;color:#D0A845;font-size:48px;font-weight:700;line-height:1.1">21</p><p style="margin:4px 0 0;color:#D9D5C8;font-size:15px">Collaborations</p></div>
+<div><p class="count" style="margin:0;font-family:'Playfair Display',serif;color:#D0A845;font-size:48px;font-weight:700;line-height:1.1">32</p><p style="margin:4px 0 0;color:#D9D5C8;font-size:15px">Programmes &amp; events</p></div>
+<div><p class="count" style="margin:0;font-family:'Playfair Display',serif;color:#D0A845;font-size:48px;font-weight:700;line-height:1.1">200+</p><p style="margin:4px 0 0;color:#D9D5C8;font-size:15px">People reached</p></div>
 </div>
 </div>
 </section>
-<section style="max-width:1120px;margin:0 auto;padding:72px 32px 0"><p class="eb">Moments</p><h2 style="margin:0 0 32px;font-family:'Space Grotesk',sans-serif;font-size:36px;line-height:1.15">From our events</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px"><div class="photo">[Add event photo]</div><div class="photo">[Add event photo]</div><div class="photo">[Add event photo]</div></div></section>
+<section style="max-width:1120px;margin:0 auto;padding:72px 32px 0"><p class="eb">Moments</p><h2 style="margin:0 0 32px;font-family:'Playfair Display',serif;font-size:36px;line-height:1.15">From our events</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px"><div class="photo">[Add event photo]</div><div class="photo">[Add event photo]</div><div class="photo">[Add event photo]</div></div></section>
 <section id="programmes" style="max-width:1120px;margin:0 auto;padding:88px 32px 24px">
 <p class="eb">Programmes &amp; Events</p>
-<h2 style="margin:0 0 16px;font-family:'Space Grotesk',sans-serif;font-size:44px;line-height:1.1">What we do</h2>
-<p style="margin:0 0 40px;font-size:18px;color:#4A5878;max-width:640px">Forums, challenges, industry visits and workshops that put the capital market within reach of every student.</p>
-<div style="background:#F7F9FD;border:1px solid #D5DDEC;border-radius:20px;border-top:4px solid #D6001C;padding:40px">
+<h2 style="margin:0 0 16px;font-family:'Playfair Display',serif;font-size:44px;line-height:1.1">What we do</h2>
+<p style="margin:0 0 40px;font-size:18px;color:#5B6677;max-width:640px">Forums, challenges, industry visits and workshops that put the capital market within reach of every student.</p>
+<div style="background:#F4F1E9;border:1px solid #E2DCCB;border-radius:20px;border-top:4px solid #D0A845;padding:40px">
 <p class="eb" style="font-size:13px">Featured · Powered by Bursa Malaysia</p>
-<h3 style="margin:0 0 12px;font-family:'Space Grotesk',sans-serif;font-size:32px;line-height:1.15">BYIC Twin Perdana Program 2027</h3>
-<p style="margin:0 0 32px;color:#4A5878;max-width:640px">In collaboration with Selangor Youth Community. Phase one brings the voices; phase two opens the stage to students across Malaysia.</p>
+<h3 style="margin:0 0 12px;font-family:'Playfair Display',serif;font-size:32px;line-height:1.15">BYIC Twin Perdana Program 2027</h3>
+<p style="margin:0 0 32px;color:#5B6677;max-width:640px">In collaboration with Selangor Youth Community. Phase one brings the voices; phase two opens the stage to students across Malaysia.</p>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
 <div class="pc">
 <p class="eb" style="font-size:13px">Phase 1</p>
-<h4 style="margin:0 0 12px;font-family:'Space Grotesk',sans-serif;font-size:24px;line-height:1.2">Selangor Youth Investment Forum</h4>
-<p style="margin:0 0 20px;color:#4A5878">A forum with leading figures from the investment world, open to young people across Selangor.</p>
+<h4 style="margin:0 0 12px;font-family:'Playfair Display',serif;font-size:24px;line-height:1.2">Selangor Youth Investment Forum</h4>
+<p style="margin:0 0 20px;color:#5B6677">A forum with leading figures from the investment world, open to young people across Selangor.</p>
 <p class="ph" style="font-size:14px">[Date and venue]</p>
 </div>
 <div class="pc">
 <p class="eb" style="font-size:13px">Phase 2</p>
-<h4 style="margin:0 0 12px;font-family:'Space Grotesk',sans-serif;font-size:24px;line-height:1.2">Bursa Youth Investment &amp; Trade Challenge</h4>
-<p style="margin:0 0 20px;color:#4A5878">A national challenge for students, opened up by the momentum of the forum.</p>
+<h4 style="margin:0 0 12px;font-family:'Playfair Display',serif;font-size:24px;line-height:1.2">Bursa Youth Investment &amp; Trade Challenge</h4>
+<p style="margin:0 0 20px;color:#5B6677">A national challenge for students, opened up by the momentum of the forum.</p>
 <p class="ph" style="font-size:14px">[Registration opens]</p>
 </div>
 </div>
 </div>
-<p style="margin:24px 0 0;color:#4A5878">Also on our calendar: industry visits, workshops, industry talks and career development sessions. <a href="programmes.html" style="font-weight:600">View all programmes →</a></p>
+<p style="margin:24px 0 0;color:#5B6677">Also on our calendar: industry visits, workshops, industry talks and career development sessions. <a href="programmes.html" style="font-weight:600">View all programmes →</a></p>
 </section>
 <section style="max-width:1120px;margin:0 auto;padding:64px 32px 88px">
 <p class="eb">Discover</p>
-<h2 style="margin:0 0 40px;font-family:'Space Grotesk',sans-serif;font-size:40px;line-height:1.15">More from BYIC UCS</h2>
+<h2 style="margin:0 0 40px;font-family:'Playfair Display',serif;font-size:40px;line-height:1.15">More from BYIC UCS</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
 <div id="about" class="card"><h3 class="ct">About BYIC UCS</h3><p class="cd">Who we are, our story and a message from our president.</p><a href="about.html" style="font-weight:600;text-decoration:none">Learn more →</a></div>
 <div id="knowledge" class="card"><h3 class="ct">Knowledge Centre</h3><p class="cd">Free learning resources to build your market knowledge.</p><a href="knowledge-centre.html" style="font-weight:600;text-decoration:none">Learn more →</a></div>
@@ -142,46 +184,68 @@ h2{font-size:30px !important}
 <div id="newsroom" class="card"><h3 class="ct">Newsroom</h3><p class="cd">Press releases, photo galleries, video highlights and annual reports.</p><a href="newsroom.html" style="font-weight:600;text-decoration:none">Learn more →</a></div>
 </div>
 </section>
-<section style="max-width:1120px;margin:0 auto;padding:0 32px 88px"><p class="eb">Members</p><h2 style="margin:0 0 32px;font-family:'Space Grotesk',sans-serif;font-size:36px;line-height:1.15">What members say</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px"><div class="card"><p class="cd" style="font-size:17px;color:#0B1F44">“[Member quote]”</p><p class="ph" style="font-size:14px;display:inline-block">[Name, course]</p></div><div class="card"><p class="cd" style="font-size:17px;color:#0B1F44">“[Member quote]”</p><p class="ph" style="font-size:14px;display:inline-block">[Name, course]</p></div><div class="card"><p class="cd" style="font-size:17px;color:#0B1F44">“[Member quote]”</p><p class="ph" style="font-size:14px;display:inline-block">[Name, course]</p></div></div></section>
-<section style="max-width:800px;margin:0 auto;padding:0 32px 88px"><p class="eb">FAQ</p><h2 style="margin:0 0 24px;font-family:'Space Grotesk',sans-serif;font-size:36px;line-height:1.15">Questions, answered</h2><details class="faq"><summary>Who can join?</summary><p>Any UiTM Cawangan Selangor student, from every faculty and programme.</p></details><details class="faq"><summary>Is there a membership fee?</summary><p>[Add answer]</p></details><details class="faq"><summary>Do I need investing experience?</summary><p>[Add answer]</p></details><details class="faq"><summary>How do I register?</summary><p>Use the “Register as a member” button below.</p></details><details class="faq"><summary>Is this investment advice?</summary><p>No. This website is an independent club initiative for documentation, and its content is not investment advice.</p></details><div style="border-top:1px solid #D5DDEC"></div></section>
+<section style="max-width:1120px;margin:0 auto;padding:0 32px 88px"><p class="eb">Members</p><h2 style="margin:0 0 32px;font-family:'Playfair Display',serif;font-size:36px;line-height:1.15">What members say</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px"><div class="card"><p class="cd" style="font-size:17px;color:#101D32">“[Member quote]”</p><p class="ph" style="font-size:14px;display:inline-block">[Name, course]</p></div><div class="card"><p class="cd" style="font-size:17px;color:#101D32">“[Member quote]”</p><p class="ph" style="font-size:14px;display:inline-block">[Name, course]</p></div><div class="card"><p class="cd" style="font-size:17px;color:#101D32">“[Member quote]”</p><p class="ph" style="font-size:14px;display:inline-block">[Name, course]</p></div></div></section>
+<section style="max-width:800px;margin:0 auto;padding:0 32px 88px"><p class="eb">FAQ</p><h2 style="margin:0 0 24px;font-family:'Playfair Display',serif;font-size:36px;line-height:1.15">Questions, answered</h2><details class="faq"><summary>Who can join?</summary><p>Any UiTM Cawangan Selangor student, from every faculty and programme.</p></details><details class="faq"><summary>Is there a membership fee?</summary><p>[Add answer]</p></details><details class="faq"><summary>Do I need investing experience?</summary><p>[Add answer]</p></details><details class="faq"><summary>How do I register?</summary><p>Use the “Register as a member” button below.</p></details><details class="faq"><summary>Is this investment advice?</summary><p>No. This website is an independent club initiative for documentation, and its content is not investment advice.</p></details><div style="border-top:1px solid #E2DCCB"></div></section>
 <section id="join" style="max-width:1120px;margin:0 auto;padding:0 32px 88px">
-<div style="background:#0B1F44;color:#FFFFFF;border-radius:20px;padding:56px 40px">
+<div style="background:linear-gradient(rgba(16,29,50,.9),rgba(16,29,50,.9)),url(hero-kl.jpg) center 30%/cover no-repeat;color:#FFFFFF;border-radius:20px;padding:56px 40px">
 <div style="display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 400px">
-<h2 style="margin:0 0 12px;font-family:'Space Grotesk',sans-serif;font-size:38px;line-height:1.15">Contact &amp; Join Us</h2>
-<p style="margin:0;font-size:18px;color:#DCE4F3">Open to all UiTM Cawangan Selangor students, from every faculty and programme.</p>
+<h2 style="margin:0 0 12px;font-family:'Playfair Display',serif;font-size:38px;line-height:1.15">Contact &amp; Join Us</h2>
+<p style="margin:0;font-size:18px;color:#D9D5C8">Open to all UiTM Cawangan Selangor students, from every faculty and programme.</p>
 </div>
-<a href="#" style="text-decoration:none;background:#FFFFFF;color:#0B1F44;font-weight:600;padding:16px 32px;border-radius:8px">Register as a member</a>
+<a href="join.html" style="text-decoration:none;background:#D0A845;color:#101D32;font-weight:600;padding:16px 32px;border-radius:8px">Register as a member</a>
 </div>
-<div style="display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:40px;padding-top:24px;border-top:1px solid #3A5287;font-size:15px">
-<a href="#" style="color:#FFFFFF">General enquiries</a>
-<a href="#" style="color:#FFFFFF">Collaboration enquiries</a>
-<a href="#" style="color:#FFFFFF">Sponsorship enquiries</a>
+<div style="display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:40px;padding-top:24px;border-top:1px solid #2B3A55;font-size:15px">
+<a href="mailto:byicUCS@gmail.com" style="color:#FFFFFF">General enquiries</a>
+<a href="partnership-enquiry.html" style="color:#FFFFFF">Collaboration enquiries</a>
+<a href="partnership-enquiry.html" style="color:#FFFFFF">Sponsorship enquiries</a>
 </div>
 </div>
 </section>
-<footer style="border-top:1px solid #D5DDEC;background:#F7F9FD">
+<footer style="border-top:1px solid #E2DCCB;background:#F4F1E9">
 <div style="max-width:1120px;margin:0 auto;padding:48px 32px 32px">
 <div style="display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between">
 <div style="flex:1 1 260px">
-<img src="byic-logo.png" alt="BYIC UCS" style="height:56px;width:auto;display:block;margin-bottom:16px">
-<p style="margin:0;color:#4A5878;font-size:14px;max-width:320px">Bursa Young Investor Club, UiTM Cawangan Selangor. A club under the umbrella of Bursa Malaysia.</p>
+<img src="byic-logo.png" alt="BYIC UCS" style="height:64px;width:auto;display:block;margin-bottom:16px">
+<p style="margin:0;color:#5B6677;font-size:14px;max-width:320px">Bursa Young Investor Club, UiTM Cawangan Selangor. A club under the umbrella of Bursa Malaysia.</p>
 </div>
 <div style="flex:1 1 280px">
 <p class="eb" style="font-size:13px">Find us</p>
-<p style="margin:0;color:#4A5878;font-size:15px">Faculty of Business and Management (FBM)<br>Universiti Teknologi MARA Cawangan Selangor<br>Kampus Puncak Alam, 42300 Bandar Puncak Alam<br>Selangor, Malaysia</p>
-<p style="margin:12px 0 0"><a href="mailto:byicUCS@gmail.com" style="color:#2A5BB5;font-size:15px">byicUCS@gmail.com</a></p>
+<p style="margin:0;color:#5B6677;font-size:15px">Faculty of Business and Management (FBM)<br>Universiti Teknologi MARA Cawangan Selangor<br>Kampus Puncak Alam, 42300 Bandar Puncak Alam<br>Selangor, Malaysia</p>
+<p style="margin:12px 0 0"><a href="mailto:byicUCS@gmail.com" style="color:#8A6D2F;font-size:15px">byicUCS@gmail.com</a></p>
 </div>
 <div style="flex:1 1 200px">
 <p class="eb" style="font-size:13px">Follow us</p>
-<p style="margin:0 0 8px"><a href="#" style="color:#2A5BB5;font-size:15px">Instagram [@handle]</a></p>
-<p style="margin:0"><a href="#" style="color:#2A5BB5;font-size:15px">Other social media [link]</a></p>
+<p style="margin:0 0 8px"><a href="#" style="color:#8A6D2F;font-size:15px">Instagram [@handle]</a></p>
+<p style="margin:0"><a href="#" style="color:#8A6D2F;font-size:15px">Other social media [link]</a></p>
 </div>
 </div>
-<p style="margin:32px 0 0;padding-top:20px;border-top:1px solid #D5DDEC;color:#4A5878;font-size:13px">© 2026 BYIC UCS. This website is an independent initiative of the club, made for club documentation and as a platform to connect. Its content is not investment advice.</p>
+<p style="margin:32px 0 0;padding-top:20px;border-top:1px solid #E2DCCB;color:#5B6677;font-size:13px">© 2026 BYIC UCS. This website is an independent initiative of the club, made for club documentation and as a platform to connect. Its content is not investment advice.</p>
 </div>
 </footer>
 </div>
 
+<script>
+(function(){
+var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var svg=document.querySelector('svg.deco');if(rm&&svg&&svg.pauseAnimations)svg.pauseAnimations();
+var ebs=document.querySelectorAll('section>.eb');
+if(rm||!('IntersectionObserver' in window)){ebs.forEach(function(e){e.classList.add('in')});return;}
+document.documentElement.classList.add('js');
+var vh=window.innerHeight;
+function countUp(el){var m=el.textContent.trim().match(/^(\d+)(.*)$/);if(!m)return;var n=+m[1],s=m[2],t0=null;
+function f(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1600,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f);}
+el.textContent='0'+s;requestAnimationFrame(f);}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target;io.unobserve(el);
+if(el.classList.contains('count')){countUp(el);return;}
+if(el.classList.contains('eb')){el.classList.add('in');return;}
+el.classList.add('in');setTimeout(function(){el.classList.remove('rv','in');el.style.transitionDelay='';},1400);});},{threshold:.12,rootMargin:'0px 0px -5% 0px'});
+ebs.forEach(function(e){if(e.getBoundingClientRect().top<vh*.9)e.classList.add('in');else io.observe(e);});
+document.querySelectorAll('.count').forEach(function(c){io.observe(c);});
+document.querySelectorAll('.card,.pc,.photo,.faq,section>h2').forEach(function(el){
+if(el.closest('.hl,.hc')||el.getBoundingClientRect().top<vh*.9)return;
+var i=Array.prototype.indexOf.call(el.parentNode.children,el);el.style.transitionDelay=(i%4)*90+'ms';el.classList.add('rv');io.observe(el);});
+})();
+</script>
 </body>
 </html>
